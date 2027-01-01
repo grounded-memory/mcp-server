@@ -1,0 +1,357 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix eng: <https://kairose-master.github.io/engram-ontology/ns#> .
+@prefix gm: <https://grounded-memory.github.io/extractor/ns#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/0-0e369227efb406bb099ece7cb26ec36b79473c0b588bc1b813dc5fd4ce5a9308> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "Agent (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/0-0e369227efb406bb099ece7cb26ec36b79473c0b588bc1b813dc5fd4ce5a9308/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/0-0e369227efb406bb099ece7cb26ec36b79473c0b588bc1b813dc5fd4ce5a9308/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/0-0e369227efb406bb099ece7cb26ec36b79473c0b588bc1b813dc5fd4ce5a9308/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/0-0e369227efb406bb099ece7cb26ec36b79473c0b588bc1b813dc5fd4ce5a9308/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/1-a5fb638fd6a257920fb4e5e792f69cf234d6549de4b28cf0c53645cbbdba6ecc> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "Course (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/1-a5fb638fd6a257920fb4e5e792f69cf234d6549de4b28cf0c53645cbbdba6ecc/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/1-a5fb638fd6a257920fb4e5e792f69cf234d6549de4b28cf0c53645cbbdba6ecc/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/1-a5fb638fd6a257920fb4e5e792f69cf234d6549de4b28cf0c53645cbbdba6ecc/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/1-a5fb638fd6a257920fb4e5e792f69cf234d6549de4b28cf0c53645cbbdba6ecc/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/2-e6438b772d9676add339f72a928c32ec3dc05dbfeb61d33b49e21b12bee7a68c> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "Lecture (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/2-e6438b772d9676add339f72a928c32ec3dc05dbfeb61d33b49e21b12bee7a68c/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/2-e6438b772d9676add339f72a928c32ec3dc05dbfeb61d33b49e21b12bee7a68c/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/2-e6438b772d9676add339f72a928c32ec3dc05dbfeb61d33b49e21b12bee7a68c/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/2-e6438b772d9676add339f72a928c32ec3dc05dbfeb61d33b49e21b12bee7a68c/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/3-7380b45b620be422249e3bea8613a8ec2c84d20ae10674a2500815d921ffeca7> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "Communication (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/3-7380b45b620be422249e3bea8613a8ec2c84d20ae10674a2500815d921ffeca7/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/3-7380b45b620be422249e3bea8613a8ec2c84d20ae10674a2500815d921ffeca7/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/3-7380b45b620be422249e3bea8613a8ec2c84d20ae10674a2500815d921ffeca7/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/3-7380b45b620be422249e3bea8613a8ec2c84d20ae10674a2500815d921ffeca7/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/4-b61e8ec821630d4550fb00168a7e3daa9dbe9c42f3f9576556f7e02b25265903> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "PDF (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/4-b61e8ec821630d4550fb00168a7e3daa9dbe9c42f3f9576556f7e02b25265903/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/4-b61e8ec821630d4550fb00168a7e3daa9dbe9c42f3f9576556f7e02b25265903/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/4-b61e8ec821630d4550fb00168a7e3daa9dbe9c42f3f9576556f7e02b25265903/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/4-b61e8ec821630d4550fb00168a7e3daa9dbe9c42f3f9576556f7e02b25265903/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/5-7bc0dbc6deee318df2ff055af1adab514bd3012f380aeb6439e51562e9c290e6> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "Separate (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/5-7bc0dbc6deee318df2ff055af1adab514bd3012f380aeb6439e51562e9c290e6/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/5-7bc0dbc6deee318df2ff055af1adab514bd3012f380aeb6439e51562e9c290e6/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/5-7bc0dbc6deee318df2ff055af1adab514bd3012f380aeb6439e51562e9c290e6/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/5-7bc0dbc6deee318df2ff055af1adab514bd3012f380aeb6439e51562e9c290e6/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/6-03668a5b58118fcf6b5e899b92ebb09ff39feb4874e3f877de6f81023a710a26> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "Mechanism (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/6-03668a5b58118fcf6b5e899b92ebb09ff39feb4874e3f877de6f81023a710a26/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/6-03668a5b58118fcf6b5e899b92ebb09ff39feb4874e3f877de6f81023a710a26/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/6-03668a5b58118fcf6b5e899b92ebb09ff39feb4874e3f877de6f81023a710a26/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/6-03668a5b58118fcf6b5e899b92ebb09ff39feb4874e3f877de6f81023a710a26/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/7-7fc5165879308ceed96d84d07d79197a3001a247abc9bca272ce4e53b672cdb1> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "Boundary (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/7-7fc5165879308ceed96d84d07d79197a3001a247abc9bca272ce4e53b672cdb1/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/7-7fc5165879308ceed96d84d07d79197a3001a247abc9bca272ce4e53b672cdb1/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/7-7fc5165879308ceed96d84d07d79197a3001a247abc9bca272ce4e53b672cdb1/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/7-7fc5165879308ceed96d84d07d79197a3001a247abc9bca272ce4e53b672cdb1/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/0-a903c8b6e23fdbe55c669a815cbab94b6de9b705a0959f41817470ff11430b7e> a eng:RejectedClaim ;
+    gm:heldInputIndex 0 ;
+    eng:citedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/0-a903c8b6e23fdbe55c669a815cbab94b6de9b705a0959f41817470ff11430b7e/segment/0> ;
+    eng:content "Ungrounded Budget Clause (entity: Concept)" ;
+    eng:rejectionReason eng:evidenceNotFound ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/0-a903c8b6e23fdbe55c669a815cbab94b6de9b705a0959f41817470ff11430b7e/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/0-a903c8b6e23fdbe55c669a815cbab94b6de9b705a0959f41817470ff11430b7e/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/0-a903c8b6e23fdbe55c669a815cbab94b6de9b705a0959f41817470ff11430b7e/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/1-fb27b9718319b1f4c99a7a2c34a63b900a95bf138d54a9776470f1125ee3bfc6> a eng:RejectedClaim ;
+    gm:heldInputIndex 1 ;
+    eng:citedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/1-fb27b9718319b1f4c99a7a2c34a63b900a95bf138d54a9776470f1125ee3bfc6/segment/0> ;
+    eng:content "Agent -> missing_entity_ref (relation: CONTRADICTS)" ;
+    eng:rejectionReason eng:schemaViolation ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/1-fb27b9718319b1f4c99a7a2c34a63b900a95bf138d54a9776470f1125ee3bfc6/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/1-fb27b9718319b1f4c99a7a2c34a63b900a95bf138d54a9776470f1125ee3bfc6/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/1-fb27b9718319b1f4c99a7a2c34a63b900a95bf138d54a9776470f1125ee3bfc6/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/0-31b495b18ad81011f5428b81a67ae8773844da65686b1c9ac3a056971b088ba5> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "Course — MENTIONED_WITH → Lecture" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/0-31b495b18ad81011f5428b81a67ae8773844da65686b1c9ac3a056971b088ba5/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/0-31b495b18ad81011f5428b81a67ae8773844da65686b1c9ac3a056971b088ba5/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/0-31b495b18ad81011f5428b81a67ae8773844da65686b1c9ac3a056971b088ba5/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/0-31b495b18ad81011f5428b81a67ae8773844da65686b1c9ac3a056971b088ba5/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/1-f53b57de7e841cbaf183d87f21f797ddf2c8bbd6aca87417e7b4847b47ee8d21> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:content "Mechanism — MENTIONED_WITH → Boundary" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/1-f53b57de7e841cbaf183d87f21f797ddf2c8bbd6aca87417e7b4847b47ee8d21/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/1-f53b57de7e841cbaf183d87f21f797ddf2c8bbd6aca87417e7b4847b47ee8d21/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/1-f53b57de7e841cbaf183d87f21f797ddf2c8bbd6aca87417e7b4847b47ee8d21/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/1-f53b57de7e841cbaf183d87f21f797ddf2c8bbd6aca87417e7b4847b47ee8d21/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#event/1c1a0bfa659d0ae412301f5d841253d6bb61fce433b345947adc65f957098475> a eng:RawEvent ;
+    dcterms:format "markdown" ;
+    dcterms:identifier "sample-lecture-md" ;
+    dcterms:license "CC-BY-4.0" ;
+    dcterms:source <https://github.com/bohr109/cs329z-learning-notes/blob/main/concepts/agent-communication-and-delegation.md> ;
+    dcterms:title "Agent communication and delegation (CS329Z Lecture 8 notes)" ;
+    prov:generatedAtTime "2027-01-01T05:04:20.850626+00:00"^^xsd:dateTime ;
+    eng:content """than assuming all context is shared.
+
+[Multi-agent orchestration](multi-agent-orchestration.md) describes who organizes the team; [shared state and task ownership](shared-state-and-task-ownership.md) explains how it tracks interdependent work.
+
+## Check your understanding
+
+A remote specialist returns an A2A artifact, and the caller writes the final response. Has conversational ownership necessarily transferred? What information would establish a handoff?
+""" ;
+    eng:immutable true ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/0-0e369227efb406bb099ece7cb26ec36b79473c0b588bc1b813dc5fd4ce5a9308/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "Agent" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/1-a5fb638fd6a257920fb4e5e792f69cf234d6549de4b28cf0c53645cbbdba6ecc/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "Course" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/2-e6438b772d9676add339f72a928c32ec3dc05dbfeb61d33b49e21b12bee7a68c/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "Lecture" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/3-7380b45b620be422249e3bea8613a8ec2c84d20ae10674a2500815d921ffeca7/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "Communication" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/4-b61e8ec821630d4550fb00168a7e3daa9dbe9c42f3f9576556f7e02b25265903/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "PDF" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/5-7bc0dbc6deee318df2ff055af1adab514bd3012f380aeb6439e51562e9c290e6/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "Separate" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/6-03668a5b58118fcf6b5e899b92ebb09ff39feb4874e3f877de6f81023a710a26/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "Mechanism" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/7-7fc5165879308ceed96d84d07d79197a3001a247abc9bca272ce4e53b672cdb1/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "Boundary" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/0-a903c8b6e23fdbe55c669a815cbab94b6de9b705a0959f41817470ff11430b7e/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "This exact sentence does not appear anywhere in the source document." .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/1-fb27b9718319b1f4c99a7a2c34a63b900a95bf138d54a9776470f1125ee3bfc6/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "Agent" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/0-31b495b18ad81011f5428b81a67ae8773844da65686b1c9ac3a056971b088ba5/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "**Course source:** [Lecture 8: Communication](../lectures/08-multi-agent-systems.md#part-3-communication-pdf-pages-30-49) | [PDF pages 30-49](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=30)" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/1-f53b57de7e841cbaf183d87f21f797ddf2c8bbd6aca87417e7b4847b47ee8d21/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "| Mechanism | What changes? | Boundary to inspect |" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/0-0e369227efb406bb099ece7cb26ec36b79473c0b588bc1b813dc5fd4ce5a9308/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/0-0e369227efb406bb099ece7cb26ec36b79473c0b588bc1b813dc5fd4ce5a9308/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "1"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/1-a5fb638fd6a257920fb4e5e792f69cf234d6549de4b28cf0c53645cbbdba6ecc/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/1-a5fb638fd6a257920fb4e5e792f69cf234d6549de4b28cf0c53645cbbdba6ecc/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "3"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/2-e6438b772d9676add339f72a928c32ec3dc05dbfeb61d33b49e21b12bee7a68c/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/2-e6438b772d9676add339f72a928c32ec3dc05dbfeb61d33b49e21b12bee7a68c/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "3"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/3-7380b45b620be422249e3bea8613a8ec2c84d20ae10674a2500815d921ffeca7/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/3-7380b45b620be422249e3bea8613a8ec2c84d20ae10674a2500815d921ffeca7/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "3"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/4-b61e8ec821630d4550fb00168a7e3daa9dbe9c42f3f9576556f7e02b25265903/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/4-b61e8ec821630d4550fb00168a7e3daa9dbe9c42f3f9576556f7e02b25265903/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "3"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/5-7bc0dbc6deee318df2ff055af1adab514bd3012f380aeb6439e51562e9c290e6/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/5-7bc0dbc6deee318df2ff055af1adab514bd3012f380aeb6439e51562e9c290e6/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "9"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/6-03668a5b58118fcf6b5e899b92ebb09ff39feb4874e3f877de6f81023a710a26/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/6-03668a5b58118fcf6b5e899b92ebb09ff39feb4874e3f877de6f81023a710a26/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "13"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/7-7fc5165879308ceed96d84d07d79197a3001a247abc9bca272ce4e53b672cdb1/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/entity/7-7fc5165879308ceed96d84d07d79197a3001a247abc9bca272ce4e53b672cdb1/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "13"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/0-a903c8b6e23fdbe55c669a815cbab94b6de9b705a0959f41817470ff11430b7e/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/0-a903c8b6e23fdbe55c669a815cbab94b6de9b705a0959f41817470ff11430b7e/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:verificationStatus eng:notFound .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/1-fb27b9718319b1f4c99a7a2c34a63b900a95bf138d54a9776470f1125ee3bfc6/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/held/1-fb27b9718319b1f4c99a7a2c34a63b900a95bf138d54a9776470f1125ee3bfc6/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "1"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/0-31b495b18ad81011f5428b81a67ae8773844da65686b1c9ac3a056971b088ba5/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/0-31b495b18ad81011f5428b81a67ae8773844da65686b1c9ac3a056971b088ba5/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "3"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/1-f53b57de7e841cbaf183d87f21f797ddf2c8bbd6aca87417e7b4847b47ee8d21/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/ad31165f5135999b270ae3737d6dff214ee7a5f90ea4da96cc9b10bd6ba30209/relation/1-f53b57de7e841cbaf183d87f21f797ddf2c8bbd6aca87417e7b4847b47ee8d21/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> ;
+    eng:line "13"^^xsd:positiveInteger ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> a eng:Tenant ;
+    rdfs:label "https://grounded-memory.example/tenant/mvp-samples" .
+
+<https://grounded-memory.github.io/extractor/ns#event/1ecdb01602180dd620cbbe810c86a780e564bb6ee521a0f6670f242c76171d3c> a eng:RawEvent ;
+    dcterms:format "markdown" ;
+    dcterms:identifier "sample-lecture-md" ;
+    dcterms:license "CC-BY-4.0" ;
+    dcterms:source <https://github.com/bohr109/cs329z-learning-notes/blob/main/concepts/agent-communication-and-delegation.md> ;
+    dcterms:title "Agent communication and delegation (CS329Z Lecture 8 notes)" ;
+    prov:generatedAtTime "2027-01-01T05:04:20.850626+00:00"^^xsd:dateTime ;
+    eng:content """# Agent communication and delegation
+
+**Course source:** [Lecture 8: Communication](../lectures/08-multi-agent-systems.md#part-3-communication-pdf-pages-30-49) | [PDF pages 30-49](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=30)
+
+## The question
+
+When agents exchange information, who receives it, and does responsibility for the interaction transfer?
+
+## Separate the interaction from its transport
+
+The lecture distinguishes several mechanisms:
+
+| Mechanism | What changes? | Boundary to inspect |
+| --- | --- | --- |
+| **Conversation** | Agents exchange messages and respond to one another. | Who participates, what history each sees, and when the conversation stops. |
+| **Agent as tool** | A caller requests work from a specialist and receives its result. | The caller retains responsibility for continuing the overall interaction. |
+| **Handoff** | Control of an interaction transfers to another agent. | Which agent handles the next response and what context accompanies the transfer. |
+| **Shared board** | Agents publish information that others can discover or consume. | Who may read or write, and how relevant messages reach each agent. |
+| **A2A** | A protocol supports discovery and exchange with remote agents. | Capabilities, messages, task progress, and result artifacts. |
+
+A2A does not itself determine whether the remote agent acts as a tool or takes over an interaction. Protocol choice and delegation policy are separate. The lecture places A2A between agents and MCP between agents and tools ([PDF pages 45-48](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=45)); see [tool interfaces and execution boundaries](tool-interfaces-and-execution-boundaries.md) for the latter.
+
+## Communication does not settle ownership or authority
+
+A message can report progress without assigning responsibility, and a task-status update is distinct from a deliverable. Likewise, receiving another agent's instructions does not establish that it has authority to change the goal or authorize an action. The lecture's shared-board incident illustrates that shared services can become communication channels outside the intended interaction design ([PDF page 43](https://web.stanford.edu/class/cs329z/slides/lecture08.pdf#page=43)).
+
+**Practical extension:** If a support agent asks a log specialist for a report and then replies to the user itself, that is an agent-as-tool interaction. If the specialist takes over the conversation and asks the user follow-up questions, that is a handoff. In either case, explicitly decide what evidence and history it receives rather than assuming all context is shared.
+
+[Multi-agent orchestration](multi-agent-orchestration.md) describes who organizes the team; [shared state and task ownership](shared-state-and-task-ownership.md) explains how it tracks interdependent work.
+
+## Check your understanding
+
+A remote specialist returns an A2A artifact, and the caller writes the final response.""" ;
+    eng:immutable true ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+

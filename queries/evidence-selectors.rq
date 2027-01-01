@@ -1,0 +1,9 @@
+PREFIX eng: <https://kairose-master.github.io/engram-ontology/ns#>
+PREFIX oa: <http://www.w3.org/ns/oa#>
+
+SELECT DISTINCT ?id ?predicate ?value WHERE {
+    { ?record eng:hasEvidenceSegment ?segment . }
+    UNION { ?record eng:citedSegment ?segment . }
+    ?segment oa:hasSelector ?id .
+    ?id ?predicate ?value .
+}
