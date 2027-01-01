@@ -1,0 +1,10 @@
+PREFIX eng: <https://kairose-master.github.io/engram-ontology/ns#>
+
+SELECT DISTINCT ?id ?predicate ?value WHERE {
+    { ?id a eng:Engram . }
+    UNION { ?id a eng:RejectedClaim . }
+    UNION { ?id a eng:EngramVersion . }
+    UNION { ?id a eng:RawEvent . }
+    UNION { ?id a eng:Feedback . }
+    ?id ?predicate ?value .
+}

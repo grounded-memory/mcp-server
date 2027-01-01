@@ -1,0 +1,7 @@
+PREFIX eng: <https://kairose-master.github.io/engram-ontology/ns#>
+
+SELECT DISTINCT ?id ?predicate ?value WHERE {
+    { ?record eng:hasEvidenceSegment ?id . }
+    UNION { ?record eng:citedSegment ?id . }
+    ?id ?predicate ?value .
+}
