@@ -1,12 +1,11 @@
 """Authorized read-only tools and their official FastMCP bindings."""
 
-from functools import wraps
-
 from mcp.server.fastmcp import FastMCP
 from mcp.types import ToolAnnotations
 
 from .auth import AuthRegistry
 from .backends import MemoryBackend, RdflibBackend
+from .mcp_tools import RecallBackend, RecallMemoryToolService, bind_tool, register_recall_tools
 from .models import is_procedural
 
 
@@ -112,27 +111,20 @@ class GroundedMemoryService:
 
 
 def create_mcp_server(backend: MemoryBackend | None = None, auth_registry: AuthRegistry | None = None,
-                      *, allow_default_token: bool = True) -> FastMCP:
+                      *, allow_default_token: bool = True,
+                      recall_backend: RecallBackend | None = None) -> FastMCP:
     mcp = FastMCP("grounded-memory")
     backend = backend if backend is not None else RdflibBackend()
     registry = auth_registry if auth_registry is not None else AuthRegistry.from_env()
     stdio = GroundedMemoryService(backend, registry, allow_default_token=allow_default_token)
     explicit = GroundedMemoryService(backend, registry, allow_default_token=False)
 
-    def bind(name):
-        @wraps(getattr(stdio, name))
-        def tool(*args, **kwargs):
-            # FastMCP's HTTP transports include an ASGI request in the SDK context.
-            try:
-                http_request = getattr(mcp.get_context().request_context, "request", None)
-            except ValueError:  # Direct FastMCP.call_tool, outside a protocol request.
-                http_request = None
-            return getattr(explicit if http_request is not None else stdio, name)(*args, **kwargs)
-        return tool
-
     for name in ("search_memories", "get_memory", "list_rejected_claims",
                  "get_procedural_memories", "get_store_summary"):
-        mcp.add_tool(bind(name), annotations=ToolAnnotations(
+        mcp.add_tool(bind_tool(mcp, stdio, explicit, name), annotations=ToolAnnotations(
             readOnlyHint=True, destructiveHint=False, idempotentHint=True, openWorldHint=False
         ))
+    if recall_backend is not None:
+        register_recall_tools(mcp, RecallMemoryToolService(recall_backend, registry,
+                                                           allow_default_token=allow_default_token))
     return mcp
