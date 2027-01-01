@@ -1,0 +1,15 @@
+grounded-mcp-server
+
+This project includes RDF samples and uses conventions from grounded-memory/extractor
+and grounded-memory/process-miner (Apache-2.0). Evidence matching follows
+engram_ontology/check_evidence.py (Apache-2.0).
+
+The Engram Ontology by Kairose-master/engram-ontology is licensed under
+Creative Commons Attribution 4.0 International (CC-BY-4.0).
+https://github.com/Kairose-master/engram-ontology
+
+The official MCP Python SDK (modelcontextprotocol/python-sdk) is licensed under MIT.
+https://github.com/modelcontextprotocol/python-sdk
+
+Bundled RDF includes material derived from sample documents under Apache-2.0,
+MIT, and CC-BY-4.0. Source and license metadata are retained in the RDF.

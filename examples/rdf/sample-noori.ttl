@@ -1,0 +1,348 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix eng: <https://kairose-master.github.io/engram-ontology/ns#> .
+@prefix gm: <https://grounded-memory.github.io/extractor/ns#> .
+@prefix oa: <http://www.w3.org/ns/oa#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/0-beff28dec4611fe69eb7b77d8c6052b5e77f27b2fce45c8209a2c06da5c7bab2> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "보도일시 (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/0-beff28dec4611fe69eb7b77d8c6052b5e77f27b2fce45c8209a2c06da5c7bab2/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/0-beff28dec4611fe69eb7b77d8c6052b5e77f27b2fce45c8209a2c06da5c7bab2/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/0-beff28dec4611fe69eb7b77d8c6052b5e77f27b2fce45c8209a2c06da5c7bab2/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/0-beff28dec4611fe69eb7b77d8c6052b5e77f27b2fce45c8209a2c06da5c7bab2/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/1-6fbd907301174ee38d02acfd2e8e0339c5210e03624ba538612c0ac03d052f69> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "온라인 (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/1-6fbd907301174ee38d02acfd2e8e0339c5210e03624ba538612c0ac03d052f69/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/1-6fbd907301174ee38d02acfd2e8e0339c5210e03624ba538612c0ac03d052f69/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/1-6fbd907301174ee38d02acfd2e8e0339c5210e03624ba538612c0ac03d052f69/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/1-6fbd907301174ee38d02acfd2e8e0339c5210e03624ba538612c0ac03d052f69/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/2-5343c6e502772fc328d4d4f01937094cd86f5fdbab190b4544d2b914f74cd075> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "부터 보도해 (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/2-5343c6e502772fc328d4d4f01937094cd86f5fdbab190b4544d2b914f74cd075/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/2-5343c6e502772fc328d4d4f01937094cd86f5fdbab190b4544d2b914f74cd075/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/2-5343c6e502772fc328d4d4f01937094cd86f5fdbab190b4544d2b914f74cd075/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/2-5343c6e502772fc328d4d4f01937094cd86f5fdbab190b4544d2b914f74cd075/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/3-8615039965cf67edfcc07052e5f46a5835cb4b25b5e870ba96aeb88be719d2b1> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "주시기 바랍니다 (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/3-8615039965cf67edfcc07052e5f46a5835cb4b25b5e870ba96aeb88be719d2b1/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/3-8615039965cf67edfcc07052e5f46a5835cb4b25b5e870ba96aeb88be719d2b1/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/3-8615039965cf67edfcc07052e5f46a5835cb4b25b5e870ba96aeb88be719d2b1/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/3-8615039965cf67edfcc07052e5f46a5835cb4b25b5e870ba96aeb88be719d2b1/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/4-49132dfa58cacb79b1041715e16cefa31dd0166b52968d318bea46ffe49f90a6> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "배포일시 (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/4-49132dfa58cacb79b1041715e16cefa31dd0166b52968d318bea46ffe49f90a6/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/4-49132dfa58cacb79b1041715e16cefa31dd0166b52968d318bea46ffe49f90a6/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/4-49132dfa58cacb79b1041715e16cefa31dd0166b52968d318bea46ffe49f90a6/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/4-49132dfa58cacb79b1041715e16cefa31dd0166b52968d318bea46ffe49f90a6/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/5-07d87fc3f20753fa71b756a04e7bce479e11322b3ca402a88f7e3db4033977dd> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "담당부서 (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/5-07d87fc3f20753fa71b756a04e7bce479e11322b3ca402a88f7e3db4033977dd/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/5-07d87fc3f20753fa71b756a04e7bce479e11322b3ca402a88f7e3db4033977dd/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/5-07d87fc3f20753fa71b756a04e7bce479e11322b3ca402a88f7e3db4033977dd/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/5-07d87fc3f20753fa71b756a04e7bce479e11322b3ca402a88f7e3db4033977dd/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/6-9d1422aef11b9fb1d8a1c125e73b9f5fb2c3c3fb2c1162010fd82a5d179c7278> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "거대공공연구정책과 (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/6-9d1422aef11b9fb1d8a1c125e73b9f5fb2c3c3fb2c1162010fd82a5d179c7278/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/6-9d1422aef11b9fb1d8a1c125e73b9f5fb2c3c3fb2c1162010fd82a5d179c7278/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/6-9d1422aef11b9fb1d8a1c125e73b9f5fb2c3c3fb2c1162010fd82a5d179c7278/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/6-9d1422aef11b9fb1d8a1c125e73b9f5fb2c3c3fb2c1162010fd82a5d179c7278/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/7-6cfaa80e8d1020031bfd9702aa71f307b4f79c1e86621f5b88965d6e3bd9d699> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "담당과장 (Concept)" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/7-6cfaa80e8d1020031bfd9702aa71f307b4f79c1e86621f5b88965d6e3bd9d699/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/7-6cfaa80e8d1020031bfd9702aa71f307b4f79c1e86621f5b88965d6e3bd9d699/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/7-6cfaa80e8d1020031bfd9702aa71f307b4f79c1e86621f5b88965d6e3bd9d699/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/7-6cfaa80e8d1020031bfd9702aa71f307b4f79c1e86621f5b88965d6e3bd9d699/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/0-80d58b3fa664392cde7291f8a170636f541e081658ec82c2c636d242878cc40c> a eng:RejectedClaim ;
+    gm:heldInputIndex 0 ;
+    eng:citedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/0-80d58b3fa664392cde7291f8a170636f541e081658ec82c2c636d242878cc40c/segment/0> ;
+    eng:content "Ungrounded Budget Clause (entity: Concept)" ;
+    eng:rejectionReason eng:evidenceNotFound ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/0-80d58b3fa664392cde7291f8a170636f541e081658ec82c2c636d242878cc40c/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/0-80d58b3fa664392cde7291f8a170636f541e081658ec82c2c636d242878cc40c/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/0-80d58b3fa664392cde7291f8a170636f541e081658ec82c2c636d242878cc40c/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/1-8945dd662742c4278f05ccb0a910bef0de88dca802cefc52818f0ecfc8b550e6> a eng:RejectedClaim ;
+    gm:heldInputIndex 1 ;
+    eng:citedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/1-8945dd662742c4278f05ccb0a910bef0de88dca802cefc52818f0ecfc8b550e6/segment/0> ;
+    eng:content "보도일시 -> missing_entity_ref (relation: CONTRADICTS)" ;
+    eng:rejectionReason eng:schemaViolation ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/1-8945dd662742c4278f05ccb0a910bef0de88dca802cefc52818f0ecfc8b550e6/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/1-8945dd662742c4278f05ccb0a910bef0de88dca802cefc52818f0ecfc8b550e6/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/1-8945dd662742c4278f05ccb0a910bef0de88dca802cefc52818f0ecfc8b550e6/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/0-8c8222879c6e1ebbab0453386942c05d27be6c4cd0a74141badc344599cc50e4> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "보도일시 — MENTIONED_WITH → 온라인" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/0-8c8222879c6e1ebbab0453386942c05d27be6c4cd0a74141badc344599cc50e4/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/0-8c8222879c6e1ebbab0453386942c05d27be6c4cd0a74141badc344599cc50e4/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/0-8c8222879c6e1ebbab0453386942c05d27be6c4cd0a74141badc344599cc50e4/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/0-8c8222879c6e1ebbab0453386942c05d27be6c4cd0a74141badc344599cc50e4/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/1-17c65689fd3c3ec904c478ecc8d302144c9a38adf4c19e134a8381f22c23fcf7> a eng:Engram ;
+    prov:wasDerivedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:content "배포일시 — MENTIONED_WITH → 담당부서" ;
+    eng:hasEvidenceSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/1-17c65689fd3c3ec904c478ecc8d302144c9a38adf4c19e134a8381f22c23fcf7/segment/0> ;
+    eng:status eng:candidate ;
+    eng:strength 0.6 ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/1-17c65689fd3c3ec904c478ecc8d302144c9a38adf4c19e134a8381f22c23fcf7/segment/0/check> a prov:Activity,
+        eng:EvidenceCheck ;
+    prov:used <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/1-17c65689fd3c3ec904c478ecc8d302144c9a38adf4c19e134a8381f22c23fcf7/segment/0> ;
+    eng:checkedSegment <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/1-17c65689fd3c3ec904c478ecc8d302144c9a38adf4c19e134a8381f22c23fcf7/segment/0> .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/0-beff28dec4611fe69eb7b77d8c6052b5e77f27b2fce45c8209a2c06da5c7bab2/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "보도일시" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/1-6fbd907301174ee38d02acfd2e8e0339c5210e03624ba538612c0ac03d052f69/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "온라인" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/2-5343c6e502772fc328d4d4f01937094cd86f5fdbab190b4544d2b914f74cd075/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "부터 보도해" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/3-8615039965cf67edfcc07052e5f46a5835cb4b25b5e870ba96aeb88be719d2b1/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "주시기 바랍니다" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/4-49132dfa58cacb79b1041715e16cefa31dd0166b52968d318bea46ffe49f90a6/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "배포일시" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/5-07d87fc3f20753fa71b756a04e7bce479e11322b3ca402a88f7e3db4033977dd/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "담당부서" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/6-9d1422aef11b9fb1d8a1c125e73b9f5fb2c3c3fb2c1162010fd82a5d179c7278/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "거대공공연구정책과" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/7-6cfaa80e8d1020031bfd9702aa71f307b4f79c1e86621f5b88965d6e3bd9d699/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "담당과장" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/0-80d58b3fa664392cde7291f8a170636f541e081658ec82c2c636d242878cc40c/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "This exact sentence does not appear anywhere in the source document." .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/1-8945dd662742c4278f05ccb0a910bef0de88dca802cefc52818f0ecfc8b550e6/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "보도일시" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/0-8c8222879c6e1ebbab0453386942c05d27be6c4cd0a74141badc344599cc50e4/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "| 보도일시 | 2018. 9. 4.(화) 조간(온라인 9. 3. 12:00)부터 보도해 주시기 바랍니다. |  |  |" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/1-17c65689fd3c3ec904c478ecc8d302144c9a38adf4c19e134a8381f22c23fcf7/segment/0/quote> a oa:TextQuoteSelector ;
+    oa:exact "| 배포일시 | 2018. 9. 3.(월) 09:00 | 담당부서 | 거대공공연구정책과 |" .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/0-beff28dec4611fe69eb7b77d8c6052b5e77f27b2fce45c8209a2c06da5c7bab2/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/0-beff28dec4611fe69eb7b77d8c6052b5e77f27b2fce45c8209a2c06da5c7bab2/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/1-6fbd907301174ee38d02acfd2e8e0339c5210e03624ba538612c0ac03d052f69/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/1-6fbd907301174ee38d02acfd2e8e0339c5210e03624ba538612c0ac03d052f69/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/2-5343c6e502772fc328d4d4f01937094cd86f5fdbab190b4544d2b914f74cd075/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/2-5343c6e502772fc328d4d4f01937094cd86f5fdbab190b4544d2b914f74cd075/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/3-8615039965cf67edfcc07052e5f46a5835cb4b25b5e870ba96aeb88be719d2b1/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/3-8615039965cf67edfcc07052e5f46a5835cb4b25b5e870ba96aeb88be719d2b1/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/4-49132dfa58cacb79b1041715e16cefa31dd0166b52968d318bea46ffe49f90a6/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/4-49132dfa58cacb79b1041715e16cefa31dd0166b52968d318bea46ffe49f90a6/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/5-07d87fc3f20753fa71b756a04e7bce479e11322b3ca402a88f7e3db4033977dd/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/5-07d87fc3f20753fa71b756a04e7bce479e11322b3ca402a88f7e3db4033977dd/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/6-9d1422aef11b9fb1d8a1c125e73b9f5fb2c3c3fb2c1162010fd82a5d179c7278/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/6-9d1422aef11b9fb1d8a1c125e73b9f5fb2c3c3fb2c1162010fd82a5d179c7278/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/7-6cfaa80e8d1020031bfd9702aa71f307b4f79c1e86621f5b88965d6e3bd9d699/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/entity/7-6cfaa80e8d1020031bfd9702aa71f307b4f79c1e86621f5b88965d6e3bd9d699/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/0-80d58b3fa664392cde7291f8a170636f541e081658ec82c2c636d242878cc40c/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/0-80d58b3fa664392cde7291f8a170636f541e081658ec82c2c636d242878cc40c/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:notFound .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/1-8945dd662742c4278f05ccb0a910bef0de88dca802cefc52818f0ecfc8b550e6/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/held/1-8945dd662742c4278f05ccb0a910bef0de88dca802cefc52818f0ecfc8b550e6/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/0-8c8222879c6e1ebbab0453386942c05d27be6c4cd0a74141badc344599cc50e4/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/0-8c8222879c6e1ebbab0453386942c05d27be6c4cd0a74141badc344599cc50e4/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/1-17c65689fd3c3ec904c478ecc8d302144c9a38adf4c19e134a8381f22c23fcf7/segment/0> a oa:SpecificResource,
+        eng:EvidenceSegment ;
+    rdfs:comment "paragraph 1" ;
+    oa:hasSelector <https://grounded-memory.github.io/extractor/ns#claim/2c232f4696ce768e5ab9c0838c49cf5058ce79558e8dcd3d17973790c180b7a2/relation/1-17c65689fd3c3ec904c478ecc8d302144c9a38adf4c19e134a8381f22c23fcf7/segment/0/quote> ;
+    oa:hasSource <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    prov:wasQuotedFrom <https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> ;
+    eng:verificationStatus eng:verbatim .
+
+<https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> a eng:Tenant ;
+    rdfs:label "https://grounded-memory.example/tenant/mvp-samples" .
+
+<https://grounded-memory.github.io/extractor/ns#event/a57a712c44704ece7c4e45d163073f87511cda25479957e1c637d3beec41fabc> a eng:RawEvent ;
+    dcterms:format "hwp" ;
+    dcterms:identifier "sample-noori-hwp" ;
+    dcterms:license "MIT" ;
+    dcterms:source <https://github.com/ohah/hwpjs/blob/main/apps/docs/docs/public/demo/noori.hwp> ;
+    dcterms:title "Nuri-ho Press Release (HWP sample)" ;
+    prov:generatedAtTime "2027-01-01T05:04:19.580462+00:00"^^xsd:dateTime ;
+    eng:content """| 보도일시 | 2018. 9. 4.(화) 조간(온라인 9. 3. 12:00)부터 보도해 주시기 바랍니다. |  |  |
+| --- | --- | --- | --- |
+| 배포일시 | 2018. 9. 3.(월) 09:00 | 담당부서 | 거대공공연구정책과 |
+| 담당과장 | 장인숙(02-2110-2430) | 담 당 자 | 용찬재 사무관(02-2110-2428) |
+
+우리가 독자 개발하여 최초 발사하는 한국형발사체, 국민이 정한 그 이름은 ｢누리｣ “세상”의 옛말로, 우주까지 확장된 새로운 세상을 연다는 의미 - 명칭공모전에 1만건 이상 응모, 뜨거운 관심 보여 -
+
+□ 과학기술정보통신부(장관 유영민, 이하 ‘과기정통부’)는 우리나라 최초로 순수 우리기술로 개발 중인 한국형발사체(KSLV-2)의 새로운 이름으로 “누리”가 선정되었다고 밝혔다.
+
+o 한국형발사체는 1.5톤급 실용위성을 지구 저궤도(600km~800km)까지 쏘아 올릴 수 있는 3단형 우주발사체로, 연간 130여개 기관이 참여하여 2021년 발사를 목표로 개발하고 있다.
+
+o 올해 10월에는 한국형발사체의 핵심부품인 75톤 액체엔진의 비행성능을 확인하기 위해 시험발사체를 발사할 예정이다.
+
+□ 과기정통부는 한국항공우주연구원(원장 임철호, 이하 ‘항우연’)과 함께 그간 별도의 명칭 없이 ‘한국형발사체’라 불려온 우리 발사체의 새로운 이름을 선정하기 위해 대국민 명칭 공모전을 실시하였다.
+
+o 4월 27일부터 5월 31일까지 실시한 동 명칭 공모에는 약 6,300여명의 국민이 참여하여 총 10,000건 이상의 응모작을 제출하여 뜨거운 관심을 보였다.
+
+o 명칭선정절차는 제출된 응모작에 대해 네이미스트, 카피라이터, 국어교사 등 외부 전문가가 주제와의 적합성, 상징성, 참신성, 발음 및 기억의 용의성 등을 기준으로 후보작을 선별한 후,
+
+o 발사체 개발에 직접 참여하고 있는 연구자, 산업체 관계자 약 400명의 선호도 조사를 통해 최종 선정하는 절차로 진행되었다.
+
+□ 이러한 절차를 거쳐 한국형발사체의 새로운 명칭은 ‘누리’로 결정되었으며, 동 명칭은 앞으로 우리나라 독자 발사체인 ‘한국형발사체’의 공식 명칭으로 사용될 예정이다.
+
+o 동 명칭을 제출한 경상대학교 에너지기계공학과 백승엽 학생은 ‘누리’는 ‘세상’의 옛말로 우주로까지 확장된 새로운 세상을 연다는 의미로, 우리 손으로 만든 발사체로 온 우주를 누비고 미래 발전을 누리길 희망하는 마음을 담았다고 밝혔다.
+
+o 백승엽학생에게는 오는 9월 7일(금)에 과기정통부 장관상과 함께 소정의 상금이 수여될 예정이다.
+
+□ 과기정통부 거대공공연구정책관은 “명칭 공모전을 통해 우리국민의 우주에 대한 높은 관심을 확인할 수 있었다”며 “새로운 이름에 걸맞게 무한한 가능성을 갖고 있는 우주공간을 우리 발사체로 직접 개척할 수 있도록 최선을 다할 것” 이라고 밝혔다.
+
+| 이 자료에 대하여 더욱 자세한 내용을 원하시면 과학기술정보통신부 용찬재 사무관(☎ 02-2110-2428)에게 연락주시기 바랍니다.
+
+| 붙임 |  | 한국형발사체(누리호)와 시험발사체 비교 |
+| --- | --- | --- |
+| 구 분 | 한국형발사체(누리호) | 시험발사체 |
+| 형 상 |  |  |
+| 목 적 | 1.5톤급 실용위성을 지구저궤도(600~800km)에 투입 | 한국형발사체 75톤급 엔진의 비행성능 검증 |
+| 총 길이 | 47.2 m | 25.8 m |
+| 최대 직경 | 3.5 m | 2.6 m |
+| 이륙 중량 | 200 톤 | 52.1 톤 |
+| 탑재체 중량 | 1.5 톤 | - |
+| 단 수 | 3단 | 1단 |""" ;
+    eng:immutable true ;
+    eng:tenant <https://grounded-memory.github.io/extractor/ns#tenant/https%3A%2F%2Fgrounded-memory.example%2Ftenant%2Fmvp-samples> .
+

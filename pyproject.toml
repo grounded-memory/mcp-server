@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "grounded-mcp-server"
+version = "0.1.0"
+description = "Read-only MCP access to grounded memories and their provenance"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = ["mcp>=1.9,<2", "rdflib>=7.1,<8"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+trustgraph = ["trustgraph-cli==3.2.5"]
+
+[project.scripts]
+grounded-mcp-server = "grounded_mcp_server.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+dev-mode-dirs = ["src"]
+packages = ["src/grounded_mcp_server"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"queries" = "grounded_mcp_server/_queries"
+"examples/rdf" = "grounded_mcp_server/_examples_rdf"
